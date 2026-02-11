@@ -1,0 +1,38 @@
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+        }
+
+        form {
+            max-width: 320px;
+        }
+
+        .field {
+            margin-bottom: 15px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .captcha-box {
+            font-weight: bold;
+            background: #f0f0f0;
+            padding: 8px;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        button {
+            width: 100%;
+            padding: 8px;
+            cursor: pointer;
+        }
+    

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Login with Captcha</title>
+    <link rel="stylesheet" href="../Styles/Styles.css">
+
+</head>
+<body>
+
+<form id="myForm">
+
+    <!-- Username -->
+    <div class="field">
+        <input type="text" placeholder="Username" required>
+    </div>
+
+    <!-- Password -->
+    <div class="field">
+        <input type="password" placeholder="Password" required>
+    </div>
+
+    <!-- Captcha Section (hidden initially) -->
+    <div id="captchaSection" class="hidden">
+        <div class="captcha-box" id="captchaText"></div>
+
+        <div class="field">
+            <input type="text" id="captchaInput" placeholder="Enter Captcha">
+        </div>
+    </div>
+
+    <button type="submit">Submit</button>
+</form>
+
+
+<script src="../Script/Script.js"></script>
+</body>
+</html>
